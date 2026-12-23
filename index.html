@@ -55,7 +55,7 @@ button{border-radius:30px;background:linear-gradient(100deg,#e31b2d,#2e3192);col
 <section><h2>Check your ticket</h2><form id="c"><label>Ticket code<input name="code" required maxlength="12"></label><button>Check status</button><p id="st" role="status"></p></form></section>
 </main>
 <script>
-const URL_ = https://script.google.com/macros/s/AKfycbxvfg6tnToC-eiugA_y7NrH6chFhzFVw7Yl5D0gDuHLwzwGlWvOFHjJ1T440IrVm8eKIQ/exec;
+const URL_ = 'https://script.google.com/macros/s/AKfycbxLzag02GDesi96WefKLB-RqFE_PSCdf5G4JrqHBdFNldhQIMI7rNaF86D-FthdwxuheA/exec';
 const $=id=>document.getElementById(id), ready=URL_.startsWith('https://');
 $('go').disabled=!ready; $('note').textContent=ready?'':'Ticket sending is not set up yet.';
 $('f').onsubmit=async e=>{
